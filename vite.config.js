@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 const rewrites = {
   '/thank-you': '/thank-you.html',
   '/thankyou': '/thank-you.html',
-  '/price-guide': '/price-guide.html',
+  '/price-guide': '/thank-you.html',
 };
 
 function cleanUrls() {

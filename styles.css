@@ -282,31 +282,8 @@ p { margin: 0 0 1em; }
 .ty-hero .badges { max-width: 760px; margin: 28px auto 0; text-align: left; }
 @media (min-width: 768px) { .ty-hero .badges { grid-template-columns: repeat(4, 1fr); } }
 
-/* Guide price cards (thank-you page only) */
-.price-cards { display: grid; gap: 18px; max-width: 920px; margin: 0 auto; }
-@media (min-width: 768px) { .price-cards { grid-template-columns: 1fr 1fr; } }
-.price-card {
-  position: relative;
-  background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 28px 24px 22px;
-}
-.price-card--featured { border: 2px solid var(--gold); box-shadow: var(--shadow); }
-.price-tag {
-  position: absolute; top: -13px; left: 24px;
-  background: var(--gold-btn); color: var(--white);
-  font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase;
-  padding: 4px 12px; border-radius: 999px;
-}
-.price-card h3 { font-size: 22px; margin-bottom: 6px; }
-.price-desc { color: var(--ink-soft); font-size: 16px; }
-.price { font-size: clamp(23px, 6.2vw, 28px); font-weight: 700; margin: 0 0 18px; line-height: 1.2; }
-.price-from { display: block; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
-.price-vat { white-space: nowrap; font-size: 16px; color: var(--muted); font-weight: 700; }
-.price-card .ticks { margin: 0; }
-.price-card .ticks li { font-size: 16px; }
-.vat-note { max-width: 760px; margin: 22px auto 0; text-align: center; font-size: 14px; color: var(--muted); }
+#calendar { scroll-margin-top: 76px; }
+.calendar-card { max-width: 860px; margin: 0 auto; background: #fff; color: var(--ink); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow); }
 
 /* ---------- Footer: plain text, no links ---------- */
 .site-footer {
