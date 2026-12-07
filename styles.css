@@ -1,17 +1,17 @@
 /* =========================================================
    West Wales Windows and Doors — Conservatory Roof Funnel
    Brand colours sampled from logo.webp:
-     gold  #917919  (house icon)   → ACCENT: buttons + badges only
+     teal  #18B5AD  (accent)       → ACCENT: buttons + badges only
      ink   #141414  (wordmark)     → primary text / dark sections
    ========================================================= */
 :root {
   --ink: #141414;
   --ink-soft: #3d3a33;
   --muted: #615c51;
-  --gold: #917919;          /* sampled accent */
-  --gold-btn: #7a6514;      /* accent, darkened for white-text contrast (AA) */
-  --gold-btn-hover: #63520f;
-  --gold-tint: #f4eed8;
+  --gold: #18B5AD;
+  --gold-btn: #18B5AD;
+  --gold-btn-hover: #129089;
+  --gold-tint: #e3f7f6;
   --cream: #f8f6f0;
   --line: #e6e1d3;
   --white: #ffffff;
@@ -46,7 +46,7 @@ p { margin: 0 0 1em; }
   padding: 12px 24px;
   border-radius: 999px;
   background: var(--gold-btn);
-  color: var(--white);
+  color: var(--ink);
   font-weight: 700;
   font-size: 16px;
   text-decoration: none;
@@ -55,7 +55,7 @@ p { margin: 0 0 1em; }
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
-.btn:hover { background: var(--gold-btn-hover); }
+.btn:hover { background: var(--gold-btn-hover); color: var(--white); }
 .btn:active { transform: translateY(1px); }
 .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .btn-lg { min-height: 56px; padding: 16px 32px; font-size: 18px; }
@@ -105,11 +105,11 @@ p { margin: 0 0 1em; }
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #e9dcae;
+  color: #7fe0da;
   margin-bottom: 12px;
 }
 .hero h1 { font-size: clamp(30px, 7.4vw, 50px); margin-bottom: 18px; }
-.hero h1 .hl { color: #e9dcae; }
+.hero h1 .hl { color: #7fe0da; }
 .hero-sub { font-size: 18px; color: rgba(255, 255, 255, 0.9); margin-bottom: 22px; max-width: 34em; }
 
 /* Trust badges (accent allowed) */
@@ -131,11 +131,11 @@ p { margin: 0 0 1em; }
   font-weight: 700;
   line-height: 1.3;
   background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(233, 220, 174, 0.45);
+  border: 1px solid rgba(24, 181, 173, 0.5);
   color: var(--white);
 }
 .badge svg { flex: 0 0 26px; width: 26px; height: 26px; }
-.badge-ico { color: #e2cf8a; }
+.badge-ico { color: #18B5AD; }
 .badges--light .badge {
   background: var(--white);
   border: 1px solid var(--line);
@@ -212,7 +212,7 @@ p { margin: 0 0 1em; }
 .card-ico {
   width: 46px; height: 46px; border-radius: 12px;
   display: grid; place-items: center;
-  background: var(--ink); color: #e2cf8a;
+  background: var(--ink); color: #18B5AD;
   margin-bottom: 14px;
 }
 .card-ico svg { width: 26px; height: 26px; }
@@ -231,7 +231,7 @@ p { margin: 0 0 1em; }
   content: counter(step);
   display: grid; place-items: center;
   width: 38px; height: 38px; border-radius: 50%;
-  border: 2px solid #e2cf8a; color: #e2cf8a;
+  border: 2px solid #18B5AD; color: #18B5AD;
   font-weight: 700; margin-bottom: 14px;
 }
 .step h3 { font-size: 19px; margin-bottom: 6px; }
@@ -250,7 +250,7 @@ p { margin: 0 0 1em; }
   content: "";
   position: absolute; left: 0; top: 4px;
   width: 20px; height: 20px; border-radius: 50%;
-  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23e2cf8a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat;
+  background: var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%2318B5AD' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat;
 }
 
 .cta-band { text-align: center; }
@@ -274,7 +274,7 @@ p { margin: 0 0 1em; }
 .ty-tick {
   width: 72px; height: 72px; margin: 0 auto 20px;
   border-radius: 50%; display: grid; place-items: center;
-  background: var(--gold-btn); color: var(--white);
+  background: #18B5AD; color: #141414;
 }
 .ty-tick svg { width: 38px; height: 38px; }
 .ty-hero h1 { font-size: clamp(30px, 7vw, 48px); }
