@@ -6,6 +6,7 @@ import { resolve } from 'node:path';
 const rewrites = {
   '/thank-you': '/thank-you.html',
   '/thankyou': '/thank-you.html',
+  '/price-guide': '/price-guide.html',
 };
 
 function cleanUrls() {
@@ -32,6 +33,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         'thank-you': resolve(__dirname, 'thank-you.html'),
         thankyou: resolve(__dirname, 'thankyou.html'),
+        'price-guide': resolve(__dirname, 'price-guide.html'),
         404: resolve(__dirname, '404.html'),
       },
     },
